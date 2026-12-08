@@ -4,12 +4,9 @@ I built an in-app workflow in [Love Lens](love-lens.md) that turns feature propo
 
 ## Implemented workflow
 
-```mermaid
-flowchart LR
-    A[In-app proposal or bug report] --> B[Structured GitHub issue]
-    B --> C[Developer assigns the issue in GitHub]
-    C --> D[Coding agent starts development]
-```
+<img src="./intent_to_implementation.svg" alt="Workflow from user intent and in-app proposal through GitHub issue creation, manual agent assignment, implementation, review, and human approval" width="340">
+
+*The figure shows the broader workflow through review and merge. The implementation described below covers the in-app submission, issue creation, and manual agent handoff.*
 
 ### Capture the request in the app
 
