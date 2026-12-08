@@ -10,6 +10,7 @@ This portfolio was created specifically to showcase my independent engineering w
 
 | Case | Engineering focus | Status |
 |---|---|---|
+| [Intent to implementation](case-studies/intent-to-implementation.md) | In-app feature proposals, GitHub issue creation, manual coding-agent assignment | Implemented with manual agent assignment |
 | [Love Lens](case-studies/love-lens.md) | Spec-driven migration, production isolation, review gates | Existing web application in production; migration underway |
 | [Coretex](case-studies/coretex.md) | Context engineering, persistent knowledge, curation | Ongoing personal project |
 | [Agent infrastructure](case-studies/infrastructure.md) | Distributed agent execution and environment boundaries | Core connectivity established; workflow evolving |
